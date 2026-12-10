@@ -3,8 +3,12 @@
   "name": "uk.org.tunnel/personal-sport-mcp",
   "title": "Personal Sport MCP",
   "description": "Garmin MCP server: workouts, sleep and recovery for ChatGPT, Claude, Gemini; workouts to your watch",
+  "repository": {
+    "url": "https://github.com/yurievyuri/garmin-mcp-server",
+    "source": "github"
+  },
   "websiteUrl": "https://tunnel.org.uk/en",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
