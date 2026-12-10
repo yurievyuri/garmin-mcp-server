@@ -1,0 +1,44 @@
+# Garmin MCP server — Personal Sport MCP
+
+**A hosted MCP server for Garmin Connect data.** Connect Claude, ChatGPT, Gemini, Grok or any assistant that supports MCP to your workouts, sleep and recovery — and let it send workouts to your Garmin watch. Nothing to install.
+
+- **Website:** https://tunnel.org.uk/en
+- **MCP endpoint:** `https://tunnel.org.uk/mcp` (Streamable HTTP, OAuth sign-in)
+- **Official MCP Registry:** `uk.org.tunnel/personal-sport-mcp`
+- **Guides (11 languages):** https://tunnel.org.uk/en/guides
+- **Price:** free for now
+
+> This repository is a listing, not the source code: the server is a hosted service. Questions and feedback go through the website.
+
+## What your assistant can do
+
+- **Read:** workouts (by lap and data stream), sleep, HRV, stress, Body Battery, training readiness, VO2max, weekly and monthly load, records, goals, weight and blood pressure.
+- **Plan:** build a workout that takes today's recovery into account, show it to you first, and put it on your Garmin calendar once you agree — the watch picks it up at its next sync. Strength sessions come with exercise animations on the watch.
+- **Review:** compare a planned workout with what you did, write up a session, and test your hunches about your training against the data.
+- **Record:** log weight or blood pressure into Garmin.
+- **Remember:** injuries, preferences and agreements between conversations — visible to you and erasable.
+
+Ask things like *"How well have I recovered? Build today's workout to match"*, *"What was my load this week compared with last week?"* or *"Schedule a 20-minute strength session for tomorrow"*.
+
+![Connecting Claude to the MCP server](images/02-connect-mcp-claude.png)
+
+## How to connect
+
+1. **Sign up** at [tunnel.org.uk](https://tunnel.org.uk/en).
+2. **Connect Garmin** — with your Garmin login (read and write: workouts to the watch, measurements) or with a personal Garmin API key (read-only).
+3. **Add the MCP server to your assistant:** paste `https://tunnel.org.uk/mcp` as a custom connector in Claude, ChatGPT, Gemini or Grok and sign in. Step-by-step guides: [Claude](https://tunnel.org.uk/en/guides/connect-claude), [ChatGPT, Gemini and Grok](https://tunnel.org.uk/en/guides/connect-chatgpt-gemini-grok).
+4. **Ask away.**
+
+![A day's sleep, HRV and recovery in the portal](images/07-day-view.png)
+
+## Hosted or self-hosted?
+
+There are many open-source Garmin MCP servers you can run yourself — a good choice if you are a developer or want everything on your own machine. A hosted server trades that control for no install, OAuth sign-in, use from phone and web clients, and workouts written to the watch. A fair comparison: https://tunnel.org.uk/en/garmin-mcp-hosted-vs-self-hosted
+
+## Your data
+
+Traffic goes over HTTPS; your Garmin password (if you choose to save it), keys and conversations are stored encrypted; other users see nothing; nothing is sold or used for ads; you can disconnect Garmin with one button and have your account deleted on request. Details: https://tunnel.org.uk/en (section "How we handle your data") and the [privacy policy](https://tunnel.org.uk/privacy).
+
+---
+
+Personal Sport MCP is an independent service. It is not affiliated with or endorsed by Garmin, Anthropic, OpenAI, Google or xAI; their names are trademarks of their owners.

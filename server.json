@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "uk.org.tunnel/personal-sport-mcp",
+  "title": "Personal Sport MCP",
+  "description": "Garmin MCP server: workouts, sleep and recovery for ChatGPT, Claude, Gemini; workouts to your watch",
+  "websiteUrl": "https://tunnel.org.uk/en",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tunnel.org.uk/mcp"
+    }
+  ]
+}
