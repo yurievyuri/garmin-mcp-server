@@ -1,6 +1,6 @@
 # Garmin MCP server — Personal Sport MCP
 
-[![mcptry](https://mcptry.com/badge/uk.org.tunnel/personal-sport-mcp)](https://mcptry.com/servers/uk.org.tunnel/personal-sport-mcp)
+[![mcptry](https://mcptry.com/badge/uk.org.tunnel/personal-sport-mcp)](https://mcptry.com/servers/uk.org.tunnel/personal-sport-mcp) <a href="https://serverdex.io/server/uk-org-tunnel-personal-sport-mcp?utm_source=badge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://serverdex.io/brand/badge.svg"><img src="https://serverdex.io/brand/badge-light.svg" alt="Personal Sport MCP — listed on Serverdex" width="123" height="40"></picture></a>
 
 **A hosted MCP server for Garmin Connect data.** Connect Claude, ChatGPT, Gemini, Grok or any assistant that supports MCP to your workouts, sleep and recovery — and let it send workouts to your Garmin watch. Nothing to install.
 
