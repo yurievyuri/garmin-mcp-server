@@ -8,7 +8,16 @@
     "source": "github"
   },
   "websiteUrl": "https://tunnel.org.uk/en",
-  "version": "1.0.1",
+  "icons": [
+    {
+      "src": "https://tunnel.org.uk/images/brand/mcp-icon-128.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "128x128"
+      ]
+    }
+  ],
+  "version": "1.0.2",
   "remotes": [
     {
       "type": "streamable-http",
