@@ -44,3 +44,7 @@ Traffic goes over HTTPS; your Garmin password (if you choose to save it), keys a
 ---
 
 Personal Sport MCP is an independent service. It is not affiliated with or endorsed by Garmin, Anthropic, OpenAI, Google or xAI; their names are trademarks of their owners.
+
+## License
+
+The text and images in this repository are licensed under [CC BY 4.0](LICENSE). The hosted service itself is not open source; this repository describes it.
