@@ -1,27 +1,27 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "uk.org.tunnel/personal-sport-mcp",
-  "title": "Personal Sport MCP",
+  "title": "Sport Adviser",
   "description": "Garmin MCP server: workouts, sleep and recovery for ChatGPT, Claude, Gemini; workouts to your watch",
   "repository": {
     "url": "https://github.com/yurievyuri/garmin-mcp-server",
     "source": "github"
   },
-  "websiteUrl": "https://tunnel.org.uk/en",
+  "websiteUrl": "https://sportadviser.co.uk/en",
   "icons": [
     {
-      "src": "https://tunnel.org.uk/images/brand/mcp-icon-128.png",
+      "src": "https://sportadviser.co.uk/images/brand/mcp-icon-128.png",
       "mimeType": "image/png",
       "sizes": [
         "128x128"
       ]
     }
   ],
-  "version": "1.0.2",
+  "version": "1.0.3",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://tunnel.org.uk/mcp"
+      "url": "https://sportadviser.co.uk/mcp"
     }
   ]
 }
