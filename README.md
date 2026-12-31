@@ -134,7 +134,7 @@ Traffic goes over HTTPS. Your Garmin password (only if you choose to keep it), G
 
 One developer in London. Questions and feedback: [the support page](https://sportadviser.co.uk/en/support).
 
-[Threads](https://www.threads.com/@yuriev.yuri) · [Strava](https://www.strava.com/athletes/20720330) · [Garmin Connect](https://connect.garmin.com/app/profile/8c73c66c-476a-4b95-bec6-3a8e2b8ab9e9)
+[Instagram](https://www.instagram.com/yuriev.yuri/) · [Threads](https://www.threads.com/@yuriev.yuri) · [Strava](https://www.strava.com/athletes/20720330) · [Garmin Connect](https://connect.garmin.com/app/profile/8c73c66c-476a-4b95-bec6-3a8e2b8ab9e9)
 
 ---
 
